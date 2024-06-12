@@ -23,7 +23,7 @@
     "@mda/strapi-plugin-mda": "*",
     "@strapi/design-system": "1.7.5",
     "@strapi/plugin-sentry": "^4.10.6",
-    "@strapi/plugin-users-permissions": "4.10.6",
+    "@strapi/plugin-users-permissions": "4.24.2",
     "@strapi/strapi": "4.10.6",
     "pg": "8.11.0",
     "request": "^2.88.2",
