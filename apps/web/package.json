@@ -31,7 +31,7 @@
     "react-dom": "^18.2.0",
     "react-hook-form": "^7.44.2",
     "react-markdown": "^8.0.7",
-    "react-slick": "^0.29.0",
+    "react-slick": "^0.31.0",
     "rehype-raw": "^6.1.1",
     "simple-zustand-devtools": "^1.1.0",
     "slick-carousel": "^1.8.1",
